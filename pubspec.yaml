@@ -1,0 +1,31 @@
+name: lapor_pak
+description: Lapor Pak - platform aduan fasilitas publik.
+publish_to: 'none'
+version: 1.1.0+2
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.4
+  flutter_map: ^8.1.1
+  latlong2: ^0.9.1
+  image: ^4.5.4
+  image_picker: ^1.1.2
+  video_player: ^2.9.5
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  geolocator: ^14.0.0
+  flutter_svg: ^2.0.17
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+  fonts:
+    - family: Atkinson
+      fonts:
+        - asset: assets/Atkinson.ttf

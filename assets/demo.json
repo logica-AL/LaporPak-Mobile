@@ -1,0 +1,111 @@
+{
+  "reports": [
+    {
+      "id": "lp-0241",
+      "code": "LP-0241",
+      "title": "Jalan berlubang di Jl. Manyar",
+      "category": "Jalan",
+      "location": "Jl. Manyar Kertoarjo, Surabaya",
+      "latitude": -7.2853,
+      "longitude": 112.7724,
+      "status": "proses",
+      "residents": 4
+    },
+    {
+      "id": "lp-0242",
+      "code": "LP-0242",
+      "title": "Jalan berlubang di akses halte",
+      "category": "Jalan",
+      "location": "Akses halte Jl. Manyar, Surabaya",
+      "latitude": -7.2859,
+      "longitude": 112.7665,
+      "status": "belum_ada_tindakan",
+      "residents": 1
+    },
+    {
+      "id": "lp-0238",
+      "code": "LP-0238",
+      "title": "Saluran drainase tersumbat",
+      "category": "Fasilitas Umum",
+      "location": "Jl. Gubeng, Surabaya",
+      "latitude": -7.2681,
+      "longitude": 112.7542,
+      "status": "diselesaikan",
+      "residents": 1
+    }
+  ],
+  "entries": [
+    {
+      "id": "1",
+      "reportId": "lp-0241",
+      "author": "Bima",
+      "note": "Lubang cukup dalam di sisi kiri jalan.",
+      "createdAt": "2026-12-11T00:50:00Z",
+      "type": "laporan_awal"
+    },
+    {
+      "id": "2",
+      "reportId": "lp-0241",
+      "author": "Sari",
+      "note": "Air hujan menutup lubang sehingga sulit terlihat.",
+      "createdAt": "2026-12-11T06:10:00Z",
+      "type": "update_warga"
+    },
+    {
+      "id": "3",
+      "reportId": "lp-0241",
+      "author": "Dwi",
+      "note": "Kondisi masih sama saat lewat pagi ini.",
+      "createdAt": "2026-12-12T00:00:00Z",
+      "type": "update_warga"
+    },
+    {
+      "id": "4",
+      "reportId": "lp-0241",
+      "author": "Nara",
+      "note": "Genangan melebar hingga mendekati akses halte.",
+      "createdAt": "2026-12-12T02:40:00Z",
+      "type": "update_warga"
+    },
+    {
+      "id": "5",
+      "reportId": "lp-0241",
+      "author": "Dinas PU",
+      "note": "Petugas meninjau lokasi dan memasang penanda.",
+      "createdAt": "2026-12-12T03:30:00Z",
+      "type": "tindak_lanjut"
+    },
+    {
+      "id": "6",
+      "reportId": "lp-0242",
+      "author": "Nara",
+      "note": "Lubang di jalur masuk halte mengganggu pejalan kaki.",
+      "createdAt": "2026-12-12T04:05:00Z",
+      "type": "laporan_awal"
+    },
+    {
+      "id": "7",
+      "reportId": "lp-0238",
+      "author": "Raka",
+      "note": "Air meluap karena sumbatan di mulut saluran.",
+      "createdAt": "2026-12-10T03:00:00Z",
+      "type": "laporan_awal"
+    },
+    {
+      "id": "8",
+      "reportId": "lp-0238",
+      "author": "Dinas PU",
+      "note": "Pembersihan saluran dimulai pagi ini.",
+      "createdAt": "2026-12-11T03:00:00Z",
+      "type": "tindak_lanjut"
+    },
+    {
+      "id": "9",
+      "reportId": "lp-0238",
+      "author": "Dinas PU",
+      "note": "Saluran sudah dibersihkan dan air kembali mengalir.",
+      "createdAt": "2026-12-11T08:00:00Z",
+      "type": "penyelesaian"
+    }
+  ]
+}
